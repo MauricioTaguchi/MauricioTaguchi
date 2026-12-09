@@ -38,7 +38,7 @@ My personal projects explore the engineering behind this work. In **Income Analy
 
 I'm open to **data analyst and business intelligence roles**, remote or based in São Paulo. I also offer freelance data analysis and automation services.
 
-**Languages** · Portuguese (native) · English (advanced) · Spanish (basic)
+**Languages** · Portuguese (native) · English — B2 (upper-intermediate) · Spanish (basic)
 
 ---
 
