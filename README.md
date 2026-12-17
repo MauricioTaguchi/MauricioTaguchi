@@ -1,25 +1,25 @@
 # Maurício Taguchi
 
-I'm a data analyst in São Paulo, Brazil. I use Python and SQL to check the numbers behind reports and build dashboards in Power BI.
+[Em português](https://github.com/MauricioTaguchi/MauricioTaguchi/blob/main/README.pt-BR.md) · [Portfolio](https://mauriciotaguchi.com.br/?lang=en) · [Résumé](https://mauriciotaguchi.com.br/resume/?lang=en) · [LinkedIn](https://www.linkedin.com/in/mauriciotaguchi/)
 
-At FIPE, I worked with collective bargaining records. When two sources disagreed, I traced the difference and wrote down the checks so the research team could repeat them. I'm listed on the [technical team for the July 2024 Salariômetro bulletin](https://downloads.fipe.org.br/publicacoes/boletim-salariometro-202407.pdf#page=20).
+I’m a data analyst in São Paulo, Brazil. I use Python and SQL to reconcile records and Power BI to build reports.
 
-## Projects
+During my internship at FIPE, I worked with collective bargaining records for the [Salariômetro bulletin](https://downloads.fipe.org.br/publicacoes/boletim-salariometro-202407.pdf#page=20). When two sources disagreed, I traced the difference and wrote down the checks so another researcher could repeat them.
 
-### [DataFlow](https://github.com/MauricioTaguchi/data-analytics-platform)
+## Two payments for the same amount
 
-A customer bought two monitors on the same day, each for R$699. I kept both purchases because they had different order numbers. The duplicate in this five-row sample was a chair order. Counting it once changed which sales channel came out ahead.
+In my [reconciliation example](https://mauriciotaguchi.com.br/demos/reconciliation/?lang=en), two deposits of R$240 match different invoices. A third deposit of R$88 matches the amount on an open invoice, but the bank record has no invoice ID. I left it for review.
 
-[Try the example with simulated orders](https://mauriciotaguchi.com.br/demos/dataflow/?lang=en&case=sales-replay)
+You can run the [Python script](https://github.com/MauricioTaguchi/data-analytics-platform/tree/main/examples/reconciliation) locally with two sample CSVs. The Excel report lists the source rows for each decision. I used fictional records throughout.
 
-### [Earnings across Brazil](https://github.com/MauricioTaguchi/analise-renda-brasil)
+## What changed when IBGE revised its figures?
 
-I downloaded earnings data for the first quarter of 2026 from IBGE twice. The gap between the Federal District and Maranhão was R$4,480 in the August release and R$4,564 in December. I kept the original Power BI report alongside the revised series so readers can check which figures went into each comparison.
+I saved two releases of Brazil’s earnings data. For the same quarter, Q1 2026, the gap between the Federal District and Maranhão came to R$4,480 in the August extract and R$4,564 in December. I kept the [original Power BI report](https://mauriciotaguchi.com.br/case-studies/brazil-income.html?lang=en#power-bi-validation) so you can compare it with the [revised figures](https://mauriciotaguchi.com.br/demos/income/?lang=en&quarter=202601#df-ma-gap-title).
 
-[Compare the two releases](https://mauriciotaguchi.com.br/case-studies/brazil-income.html?lang=en)
+## Which order was counted twice?
 
-## Freelance work
+In this [five-row sales example](https://mauriciotaguchi.com.br/demos/dataflow/?lang=en&case=sales-replay), the same customer bought two R$699 monitors on the same day. The order numbers were different, so I kept both. Removing the repeated chair order changed which sales channel led. [See the calculation](https://github.com/MauricioTaguchi/data-analytics-platform/blob/main/docs/SALES_REPLAY_CASE.md).
 
-I take on fully remote projects from Brazil. If you need help reconciling payments or automating a recurring report, [email me](mailto:mauricioryotoitataguchi@gmail.com) with a short description of the files you use and what you need to deliver.
+## Working with me
 
-[Portfolio](https://mauriciotaguchi.com.br/?lang=en) · [LinkedIn](https://www.linkedin.com/in/mauriciotaguchi/)
+I take on fully remote projects from Brazil. If you need help matching two exports or automating a monthly report, [email me](mailto:mauricioryotoitataguchi@gmail.com) with a brief description of the files, the result you need and your deadline. You can leave out the records themselves.
