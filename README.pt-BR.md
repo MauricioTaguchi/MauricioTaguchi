@@ -8,7 +8,7 @@ Fiz estágio na FIPE, na equipe do [Boletim Salariômetro](https://downloads.fip
 
 ## Conciliação em Python
 
-O último depósito do [extrato fictício](https://github.com/MauricioTaguchi/data-analytics-platform/tree/main/examples/reconciliation) é de R$ 88. Há uma fatura em aberto nesse valor, mas o depósito veio sem o número da fatura. Deixei o caso para revisão.
+No extrato fictício, o [depósito `TX-08`](https://github.com/MauricioTaguchi/data-analytics-platform/blob/main/examples/reconciliation/receipts.csv) é de R$ 88. A [fatura `INV-G`](https://github.com/MauricioTaguchi/data-analytics-platform/blob/main/examples/reconciliation/invoices.csv) está em aberto pelo mesmo valor. Deixei o caso para revisão porque o depósito veio sem o número da fatura.
 
 [Veja os nove casos](https://mauriciotaguchi.com.br/demos/reconciliation/?lang=pt) ou [confira os testes](https://github.com/MauricioTaguchi/data-analytics-platform/blob/main/examples/reconciliation/test_reconcile.py). Um deles verifica se o código `001` mantém os zeros à esquerda na leitura do CSV.
 
