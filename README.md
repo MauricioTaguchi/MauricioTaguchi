@@ -2,24 +2,24 @@
 
 [Em português](https://github.com/MauricioTaguchi/MauricioTaguchi/blob/main/README.pt-BR.md) · [Portfolio](https://mauriciotaguchi.com.br/?lang=en) · [Résumé](https://mauriciotaguchi.com.br/resume/?lang=en) · [LinkedIn](https://www.linkedin.com/in/mauriciotaguchi/)
 
-I’m a data analyst in São Paulo, Brazil. I use Python and SQL to reconcile records and Power BI to build reports.
+I’m a data analyst based in São Paulo, Brazil. I work with Python, SQL and Power BI.
 
-During my internship at FIPE, I worked with collective bargaining records for the [Salariômetro bulletin](https://downloads.fipe.org.br/publicacoes/boletim-salariometro-202407.pdf#page=20). When two sources disagreed, I traced the difference and wrote down the checks so another researcher could repeat them.
+During my internship at FIPE, I worked on the [Salariômetro bulletin](https://downloads.fipe.org.br/publicacoes/boletim-salariometro-202407.pdf#page=20). I checked collective bargaining records and traced differences between the results of SQL queries and the spreadsheets the researchers used.
 
-## Two payments for the same amount
+## Reconciling payments in Python
 
-In my [reconciliation example](https://mauriciotaguchi.com.br/demos/reconciliation/?lang=en), two deposits of R$240 match different invoices. A third deposit of R$88 matches the amount on an open invoice, but the bank record has no invoice ID. I left it for review.
+The last deposit in my [sample statement](https://github.com/MauricioTaguchi/data-analytics-platform/tree/main/examples/reconciliation) is R$88. There’s an open invoice for exactly that amount, but the deposit has no invoice number. I left it for review.
 
-You can run the [Python script](https://github.com/MauricioTaguchi/data-analytics-platform/tree/main/examples/reconciliation) locally with two sample CSVs. The Excel report lists the source rows for each decision. I used fictional records throughout.
+[Inspect all nine cases](https://mauriciotaguchi.com.br/demos/reconciliation/?lang=en) or [read the tests](https://github.com/MauricioTaguchi/data-analytics-platform/blob/main/examples/reconciliation/test_reconcile.py). One checks that the CSV reader preserves the leading zeros in an invoice ID like `001`.
 
-## What changed when IBGE revised its figures?
+## A revision to Brazilian earnings data
 
-I saved two releases of Brazil’s earnings data. For the same quarter, Q1 2026, the gap between the Federal District and Maranhão came to R$4,480 in the August extract and R$4,564 in December. I kept the [original Power BI report](https://mauriciotaguchi.com.br/case-studies/brazil-income.html?lang=en#power-bi-validation) so you can compare it with the [revised figures](https://mauriciotaguchi.com.br/demos/income/?lang=en&quarter=202601#df-ma-gap-title).
+The gap in average monthly earnings between the Federal District and Maranhão was R$4,480 in the [August extract](https://mauriciotaguchi.com.br/demos/income/?edition=2026q1&quarter=202601&lang=en#df-ma-gap-title) and R$4,564 in the [December extract](https://mauriciotaguchi.com.br/demos/income/?quarter=202601&lang=en#df-ma-gap-title). Both estimates cover **Q1 2026**. I kept the August data in my [Power BI report](https://mauriciotaguchi.com.br/case-studies/brazil-income.html?lang=en#power-bi-validation) so you can reproduce the original result.
 
-## Which order was counted twice?
+## Duplicate orders in DataFlow
 
-In this [five-row sales example](https://mauriciotaguchi.com.br/demos/dataflow/?lang=en&case=sales-replay), the same customer bought two R$699 monitors on the same day. The order numbers were different, so I kept both. Removing the repeated chair order changed which sales channel led. [See the calculation](https://github.com/MauricioTaguchi/data-analytics-platform/blob/main/docs/SALES_REPLAY_CASE.md).
+In this [five-row example](https://mauriciotaguchi.com.br/demos/dataflow/?lang=en&case=sales-replay), matching solely on customer, date and amount would discard a valid R$699 sale and [put the wrong sales channel in first place](https://github.com/MauricioTaguchi/data-analytics-platform/blob/main/docs/SALES_REPLAY_CASE.md). I kept orders `100003` and `100005` and removed only the extra copy of `100002`.
 
-## Working with me
+---
 
-I take on fully remote projects from Brazil. If you need help matching two exports or automating a monthly report, [email me](mailto:mauricioryotoitataguchi@gmail.com) with a brief description of the files, the result you need and your deadline. You can leave out the records themselves.
+I take on remote freelance projects in reconciliation and reporting automation. For a quote, [email me](mailto:mauricioryotoitataguchi@gmail.com) with a brief description of the work and your deadline.
