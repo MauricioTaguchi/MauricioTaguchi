@@ -8,7 +8,7 @@ During my internship at FIPE, I worked on the [Salariômetro bulletin](https://d
 
 ## Reconciling payments in Python
 
-The last deposit in my [sample statement](https://github.com/MauricioTaguchi/data-analytics-platform/tree/main/examples/reconciliation) is R$88. There’s an open invoice for exactly that amount, but the deposit has no invoice number. I left it for review.
+Deposit [`TX-08`](https://github.com/MauricioTaguchi/data-analytics-platform/blob/main/examples/reconciliation/receipts.csv) in my sample statement is for R$88. [Invoice `INV-G`](https://github.com/MauricioTaguchi/data-analytics-platform/blob/main/examples/reconciliation/invoices.csv) is still open for the same amount. I left the deposit for review because the bank record has no invoice number.
 
 [Inspect all nine cases](https://mauriciotaguchi.com.br/demos/reconciliation/?lang=en) or [read the tests](https://github.com/MauricioTaguchi/data-analytics-platform/blob/main/examples/reconciliation/test_reconcile.py). One checks that the CSV reader preserves the leading zeros in an invoice ID like `001`.
 
