@@ -1,0 +1,49 @@
+name: Check profile examples
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 4 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  examples:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          path: MauricioTaguchi
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: MauricioTaguchi/data-analytics-platform
+          ref: main
+          path: data-analytics-platform
+          persist-credentials: false
+          sparse-checkout: |
+            examples/reconciliation
+            frontend/src/samples
+            docs/SALES_REPLAY_CASE.md
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: MauricioTaguchi/portfolio
+          ref: main
+          path: portfolio
+          persist-credentials: false
+          sparse-checkout: docs
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: MauricioTaguchi/analise-renda-brasil
+          ref: main
+          path: analise-renda-brasil
+          persist-credentials: false
+          sparse-checkout: |
+            data/staging
+            dashboard/power-bi
+      - run: python3 -B MauricioTaguchi/tests/test_profile.py -v
