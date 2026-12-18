@@ -12,7 +12,7 @@ No extrato fictício, o [depósito `TX-08`](https://github.com/MauricioTaguchi/d
 
 [Veja os nove casos](https://mauriciotaguchi.com.br/demos/reconciliation/?lang=pt) ou [confira os testes](https://github.com/MauricioTaguchi/data-analytics-platform/blob/main/examples/reconciliation/test_reconcile.py). Um deles verifica se o código `001` mantém os zeros à esquerda na leitura do CSV.
 
-## Renda por estado após a revisão do IBGE
+## Renda por estado nas bases de agosto e dezembro
 
 A diferença de rendimento médio mensal entre o Distrito Federal e o Maranhão era de R$ 4.480 na [base de agosto](https://mauriciotaguchi.com.br/demos/income/?edition=2026q1&quarter=202601&lang=pt#df-ma-gap-title) e de R$ 4.564 na [base de dezembro](https://mauriciotaguchi.com.br/demos/income/?quarter=202601&lang=pt#df-ma-gap-title). As duas estimativas são do **primeiro trimestre de 2026**. Guardei a primeira versão no [relatório do Power BI](https://mauriciotaguchi.com.br/case-studies/brazil-income.html?lang=pt#power-bi-validation) para reproduzir a conta original.
 

@@ -12,7 +12,7 @@ Deposit [`TX-08`](https://github.com/MauricioTaguchi/data-analytics-platform/blo
 
 [Inspect all nine cases](https://mauriciotaguchi.com.br/demos/reconciliation/?lang=en) or [read the tests](https://github.com/MauricioTaguchi/data-analytics-platform/blob/main/examples/reconciliation/test_reconcile.py). One checks that the CSV reader preserves the leading zeros in an invoice ID like `001`.
 
-## A revision to Brazilian earnings data
+## Comparing two estimates of the earnings gap in Brazil
 
 The gap in average monthly earnings between the Federal District and Maranhão was R$4,480 in the [August extract](https://mauriciotaguchi.com.br/demos/income/?edition=2026q1&quarter=202601&lang=en#df-ma-gap-title) and R$4,564 in the [December extract](https://mauriciotaguchi.com.br/demos/income/?quarter=202601&lang=en#df-ma-gap-title). Both estimates cover **Q1 2026**. I kept the August data in my [Power BI report](https://mauriciotaguchi.com.br/case-studies/brazil-income.html?lang=en#power-bi-validation) so you can reproduce the original result.
 
